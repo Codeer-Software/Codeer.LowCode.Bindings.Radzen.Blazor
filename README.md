@@ -1,6 +1,6 @@
 # Bindings.Radze.Blazor
 
-[Codeer.LowCode.Blazor](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Manual/blob/main/JP/README.md)に[Radzen Blazor](https://github.com/radzenhq/radzen-blazor)コンポーネントを追加するためのライブラリです。
+[Elaphos](https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Manual/blob/main/JP/README.md) (NuGet: `Codeer.LowCode.Blazor`) に[Radzen Blazor](https://github.com/radzenhq/radzen-blazor)コンポーネントを追加するためのライブラリです。
 
 [サンプル](https://lowcodedemo.azurewebsites.net/RadzenBlazor/RadzenBlazorHome)
 
@@ -71,9 +71,9 @@ DesignerからMudBlazor UIを使用したコンポーネントが配置できる
 
 ## サポートしているタイプ
 
-Codeer.LowCode.Blazorの標準コントロールに対応するMudBlazorコントロールは以下の通りです。
+Elaphosの標準コントロールに対応するMudBlazorコントロールは以下の通りです。
 
-| Codeer.LowCode.Blazor | Radzen Blazor |
+| Elaphos | Radzen Blazor |
 | --- | --- |
 | Boolean | RadzenBoolean |
 | Button | RadzenButton |

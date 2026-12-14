@@ -2,7 +2,9 @@
 
 ## Overview
 
-Codeer.LowCode.Blazor の拡張 Field ライブラリ。標準の Bootstrap ベースコンポーネントを
+製品名は Elaphos (パッケージ ID・名前空間・リポジトリ名は Codeer.LowCode.Blazor のまま)。
+
+Elaphos の拡張 Field ライブラリ。標準の Bootstrap ベースコンポーネントを
 Radzen Blazor コンポーネントに置き換える。Chart フィールドなど独自コンポーネントも含む。
 
 - **Version**: 0.5.0
@@ -68,7 +70,7 @@ Field.Services.AppInfoService.Localize(text)
 ```
 
 ### internal メソッドへのアクセス不可
-以下は Codeer.LowCode.Blazor の internal メソッドなので直接呼べない:
+以下は Elaphos 本体 (Codeer.LowCode.Blazor) の internal メソッドなので直接呼べない:
 - `Field.Localize()` → `Field.Services.AppInfoService.Localize()` を使う
 - `Field.GetRowCount()` → 自前で計算 (AutoFitRows対応含む)
 - `LabelField.IsRequired()` → 関連フィールドを自前で確認するロジックを実装
